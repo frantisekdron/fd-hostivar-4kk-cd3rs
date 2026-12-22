@@ -268,7 +268,7 @@ document.querySelectorAll('.tit article').forEach(function(a){a.addEventListener
 <div class="cm" id="cm"><div class="box">
   <button class="x" id="cmx" aria-label="Zavřít">✕</button>
   <h3>Napiš nám komentář</h3>
-  <div class="note">Zaškrtnutí v tabulce bytů se nám posílá samo. Odkaz platí do 23. 12. 2026.</div>
+  <div class="note">Zaškrtnutí v tabulce bytů se nám posílá samo. Odkaz platí do 31. 1. 2027.</div>
   <textarea id="fbtext" placeholder="Dotaz, připomínka, nebo co chceš zkombinovat…"></textarea>
   <input type="text" id="fbname" placeholder="Jméno nebo telefon (nepovinné)">
   <button class="send" id="fbsend">Odeslat FrantišekDron</button><span class="st" id="fbst"></span>
@@ -277,7 +277,7 @@ document.querySelectorAll('.tit article').forEach(function(a){a.addEventListener
 
 <script>
 (function(){
-  var TOPIC='fd-nabidky-48c2f0103d78', OFFER='Hostivař 4+kk · schválení', EXPIRES='2026-12-23';
+  var TOPIC='fd-nabidky-48c2f0103d78', OFFER='Hostivař 4+kk · schválení', EXPIRES='2027-01-31';
   var KEY='fdn:'+location.pathname, q=new URLSearchParams(location.search), me=q.has('fd');
   if(new Date()>new Date(EXPIRES+'T00:00:00')){
     document.body.innerHTML='<div class="expired"><div><div class="eyebrow" style="display:inline-block">FrantišekDron</div><h1>Platnost odkazu skončila</h1><p>Napiš nám a pošleme aktuální nabídku: honza@frantisekdron.cz · +420 723 707 958</p></div></div>';
